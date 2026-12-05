@@ -69,7 +69,41 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **BridgeAI** | AI learning platform: LangGraph orchestration chaining 4 agent steps with RAG over 500+ documents in Pinecone | [▶ Live app](https://edu-friened-12.web.app/login) · [Code](https://github.com/Aryanch1/EduFriend) |
 | **Proton** | Flutter + Firebase authentication app with login, signup, and password recovery flows | [Code](https://github.com/Aryanch1/Proton) |
 | **Smart Hotel Reservation Agent** | Python AI agent that searches, compares, and books across 4 sources | [Code](https://github.com/Aryanch1/smart_hotel_agent) |
-| **Portfolio** | My developer portfolio — projects, experience, and certifications | [▶ Live site](https://aryanmoulich.vercel.app) · [Code](https://github.com/Aryanch1/Aryanmouli-Cherupalli-Portfolio) |
+| **Portfolio** | My developer portfolio — projects, experience, and certifications | [▶ Live site](https://aryanmoulich.vercel.app) · [Code](https://github.com/Aryanch1/Aryanmouli-Cherupalli-Portfolio) | 
+| **WalkSafe** | Personal safety walk companion: route planner with Chicago landmarks on live maps (React Native · Expo · TypeScript · Leaflet) | [▶ Live app](https://walksafe.vercel.app) · [Code](https://github.com/Aryanch1/WalkSafe) |
+| **FoundIt** | Lost and found app: report lost items, post found items, and match them with AI help | [▶ Live app](https://foundit-lake.vercel.app) · [Code](https://github.com/Aryanch1/FoundIt) |
+| **EventPrep** | Event planning companion: checklists, timelines, and AI help for preparing any event | [▶ Live app](https://eventprep-alpha.vercel.app) · [Code](https://github.com/Aryanch1/EventPrep) |
+| **Orbit** | Social media app: profiles, photo feed with likes and comments, stories that expire in 24 hours, follow and friend connections, AI caption helper (Java Spring Boot backend) | [▶ Live app](https://orbitmoments.vercel.app) · [Code](https://github.com/Aryanch1/Orbit) |
+| **FixMate** | Home repair and local services finder with AI assistance (React Native · Expo · TypeScript · Gemini) | [▶ Live app](https://fixmate.vercel.app) · [Code](https://github.com/Aryanch1/FixMate) |
+| **CarCare** | Car care companion: service reminders and vehicle care tracking (Java backend) | [▶ Live app](https://carcare.vercel.app) · [Code](https://github.com/Aryanch1/CarCare) |
+| **ChoreChart** | Household chore chart app: assign, rotate, and track chores for the whole home | [Code](https://github.com/Aryanch1/ChoreChart) |
+| **PackPal** | Smart packing companion: trip packing lists that adapt to destination and weather, with AI suggestions | [Code](https://github.com/Aryanch1/PackPal) |
+| **PetPal** | Pet care companion: pet profiles, health records, and care reminders with AI help | [Code](https://github.com/Aryanch1/PetPal) |
+| **BillBeacon** | Bill tracker: read your bills, track due dates, and get reminders before you miss a payment | [Code](https://github.com/Aryanch1/BillBeacon) |
+| **RecycleRight** | Waste sorting guide: type or scan an item and learn the right stream, recycle, compost, trash, hazard, or donate | [Code](https://github.com/Aryanch1/RecycleRight) |
+| **Mini LLM From Scratch** | A real language model built and trained from zero in PyTorch on the complete works of Shakespeare: a 9.96M parameter model (validation loss 1.69) plus the preserved 2.7M first model, with tokenizer, training, generation, evaluation, and tests | [Code](https://github.com/Aryanch1/Mini-LLM-From-Scratch) |
+| **YouTube Agent Skill** | A pack of 31 Claude skills that run a YouTube channel: scripts from 21 hook formulas, titles and thumbnails, edit lists, retention, Shorts, SEO, faceless production, series planning, monetization, and courses | [Code](https://github.com/Aryanch1/YouTube-Agent-Skill) |
+| **Job Skill Global** | A Claude skill for job hunting in every major market: searches LinkedIn, Indeed, Dice, Naukri, StepStone, Reed, Bayt, and Seek, builds honestly tailored resumes, tracks applications, plus Interview Prep, LinkedIn Optimizer, Salary Negotiation, and Referral Outreach skills | [Code](https://github.com/Aryanch1/Job-Skill-Global) |
+| **DSA Vault** | 1,200+ data structures and algorithms problems solved on LeetCode and GeeksforGeeks, organized by pattern, each with a full explanation, flowchart, animated workflow, and code | [Code](https://github.com/Aryanch1/DSA-Vault) |
+| **Production RAG Service** | A working retrieval augmented generation service in Python and Flask: document chunking, a TF-IDF vector store, cited answers, an API, and an evaluation harness | [Code](https://github.com/Aryanch1/Production-RAG-Service) |
+| **LangGraph Multi-Agent System** | A real LangGraph system where a supervisor routes work between Researcher, Writer, and Reviewer agents with a revision loop | [Code](https://github.com/Aryanch1/LangGraph-Multi-Agent-System) |
+| **MCP Server** | A Model Context Protocol server built on the official Python SDK with 10 working offline tools and a tested client | [Code](https://github.com/Aryanch1/MCP-Server) |
+| **System Design Builds** | Four working system design builds with tests: a URL shortener, a notification service, a job queue, and a rate limiter | [Code](https://github.com/Aryanch1/System-Design-Builds) |
+| **AI Engineering Playbook** | My engineering notes on building AI systems: RAG, agents, MCP, evaluation, and production lessons | [Code](https://github.com/Aryanch1/AI-Engineering-Playbook) |
+| **Spring Boot TaskFlow API** | A Java and Spring Boot 3 REST API for projects and tasks: full CRUD, filters, a status endpoint, and a project summary, with validation, clean errors, and 28 passing tests | [Code](https://github.com/Aryanch1/Spring-Boot-TaskFlow-API) |
+| **Invoice Maker** | Create clean invoices in the browser: line items, tax, discounts, live totals, saved invoices, and a print ready view (React · TypeScript, 20 unit tests) | [Code](https://github.com/Aryanch1/Invoice-Maker) |
+| **Medicine Explainer** | Reads a lab report or medicine name and explains every value in plain words, with the questions to ask your doctor | [Code](https://github.com/Aryanch1/Medicine-Explainer) |
+| **Hospital Bill Checker** | Checks a hospital bill line by line for duplicates, math errors, and charges above reference ranges | [Code](https://github.com/Aryanch1/Hospital-Bill-Checker) |
+| **Study Buddy RAG** | Ask questions over your own study material and get cited answers plus generated quizzes (offline RAG) | [Code](https://github.com/Aryanch1/Study-Buddy-RAG) |
+| **Gov Scheme Finder** | Matches a person's profile against 35 real Indian government schemes and explains eligibility in plain words | [Code](https://github.com/Aryanch1/Gov-Scheme-Finder) |
+| **Scam Shield** | Paste any message and get a scam risk verdict from 39 weighted rules, with every red flag explained | [Code](https://github.com/Aryanch1/Scam-Shield) |
+| **Legal Notice Explainer** | Explains legal notices and agreements in plain words: deadlines, amounts, sections, and what you must do | [Code](https://github.com/Aryanch1/Legal-Notice-Explainer) |
+| **Exam Doubt Solver** | Step by step doubt solving for school concepts in Maths, Physics, Chemistry, and Biology, with Hindi and Telugu key terms | [Code](https://github.com/Aryanch1/Exam-Doubt-Solver) |
+| **Elder Voice Assistant** | A patient question answering assistant for elders: short plain answers on medicines, phone help, pension, and scam safety | [Code](https://github.com/Aryanch1/Elder-Voice-Assistant) |
+| **Vision Reader** | Describes a photo in spoken style plain words for blind users: scene, objects, positions, safety notes, and any text in the picture | [Code](https://github.com/Aryanch1/Vision-Reader) |
+| **Farmer Advisor** | Crop advice for 6 crops across the season: sowing calendars, problem topics with steps, and when to visit the agriculture office | [Code](https://github.com/Aryanch1/Farmer-Advisor) |
+| **Small Shop Helper** | A small shop system: stock, billing with spoken style order parsing, low stock alerts, on SQLite with a CLI and API | [Code](https://github.com/Aryanch1/Small-Shop-Helper) |
+| **Student Career Pack** | Generates a week by week preparation plan for student developers: DSA rotation, role matched projects, resume and interview templates, and a progress tracker | [Code](https://github.com/Aryanch1/Student-Career-Pack) |
 
 ---
 
