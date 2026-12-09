@@ -107,6 +107,16 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Farmer Advisor** | Crop advice for 6 crops across the season: sowing calendars, problem topics with steps, and when to visit the agriculture office | [Code](https://github.com/Aryanch1/Farmer-Advisor) |
 | **Small Shop Helper** | A small shop system: stock, billing with spoken style order parsing, low stock alerts, on SQLite with a CLI and API | [Code](https://github.com/Aryanch1/Small-Shop-Helper) |
 | **Student Career Pack** | Generates a week by week preparation plan for student developers: DSA rotation, role matched projects, resume and interview templates, and a progress tracker | [Code](https://github.com/Aryanch1/Student-Career-Pack) |
+| **MoveMate** | Moving companion app: plan a move, track boxes, and organize moving day tasks | [▶ Live app](https://movemate-umber.vercel.app) · [Code](https://github.com/Aryanch1/MoveMate) |
+| **ReadyKit** | Readiness kit app: checklists and essentials to get prepared for anything | [▶ Live app](https://readykit-iota.vercel.app) · [Code](https://github.com/Aryanch1/ReadyKit) |
+| **ListWise** | A smart list app: create, organize, and track lists in one place | [▶ Live app](https://listwise-five.vercel.app) · [Code](https://github.com/Aryanch1/ListWise) |
+| **CareBridge** | A care coordination app: connecting patients, caregivers, and support in one place | [▶ Live app](https://carebridge-eta-azure.vercel.app) · [Code](https://github.com/Aryanch1/CareBridge) |
+| **RescuePlate** | A food rescue app: save surplus food from going to waste | [▶ Live app](https://rescueplate-gray.vercel.app) · [Code](https://github.com/Aryanch1/RescuePlate) |
+| **MCP Job Hunt Tools** | MCP tools for job hunting: search jobs and manage applications | [Code](https://github.com/Aryanch1/MCP-Job-Hunt-Tools) |
+| **DSA Explainer** | Explains data structures and algorithms concepts in plain words | [Code](https://github.com/Aryanch1/DSA-Explainer) |
+| **Notes Knowledge Base** | A knowledge base built from notes: search and browse organized notes | [Code](https://github.com/Aryanch1/Notes-Knowledge-Base) |
+| **MCP Study Tools** | MCP tools for studying: helpers for learning and revision | [Code](https://github.com/Aryanch1/MCP-Study-Tools) |
+| **Instagram Agent Skill** | A Claude skill for running an Instagram account: content and engagement | [Code](https://github.com/Aryanch1/Instagram-Agent-Skill) |
 
 ---
 
