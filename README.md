@@ -117,7 +117,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Notes Knowledge Base** | A knowledge base built from notes: search and browse organized notes | [Code](https://github.com/Aryanch1/Notes-Knowledge-Base) |
 | **MCP Study Tools** | MCP tools for studying: helpers for learning and revision | [Code](https://github.com/Aryanch1/MCP-Study-Tools) |
 | **Instagram Agent Skill** | A Claude skill for running an Instagram account: content and engagement | [Code](https://github.com/Aryanch1/Instagram-Agent-Skill) |
-
+| **Building in the Open  — Substack** | My Substack publication - notes on building in the open | [Read on Substack](https://aryanmouli.substack.com) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
