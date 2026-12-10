@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **Daily-Skills-Pack-2026-12-10** | Daily Skills Pack — 50 Claude skills by Aryanmouli Cherupalli: teen editing, developer tools, job hunt, everyday helpers, and small business skills, each trial tested | [Code](https://github.com/Aryanch1/Daily-Skills-Pack-2026-12-10) |
 | **WaterWise** | Daily hydration companion (React Native · Expo · TypeScript · Gemini AI · Python): log drinks, follow a personal daily goal, keep a streak, and get short plain tips from an AI hydration coach | [Code](https://github.com/Aryanch1/WaterWise) |
 | **Code-Reviewer** | A Claude Skill that reviews code for bugs, style, and security issues with fixes, plus a Python quick scan checker with tests | [Code](https://github.com/Aryanch1/Code-Reviewer) |
 | **MindMate AI** | AI assistant app (React Native · Expo · TypeScript): chat, summarize, rewrite, explain code — bring-your-own-key on mobile, live AI built into the web version | [▶ Live app](https://mindmate-si.vercel.app) · [Code](https://github.com/Aryanch1/Mindmate-SI) |
