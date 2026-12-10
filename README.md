@@ -55,6 +55,8 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **WaterWise** | Daily hydration companion (React Native · Expo · TypeScript · Gemini AI · Python): log drinks, follow a personal daily goal, keep a streak, and get short plain tips from an AI hydration coach | [Code](https://github.com/Aryanch1/WaterWise) |
+| **Code-Reviewer** | A Claude Skill that reviews code for bugs, style, and security issues with fixes, plus a Python quick scan checker with tests | [Code](https://github.com/Aryanch1/Code-Reviewer) |
 | **MindMate AI** | AI assistant app (React Native · Expo · TypeScript): chat, summarize, rewrite, explain code — bring-your-own-key on mobile, live AI built into the web version | [▶ Live app](https://mindmate-si.vercel.app) · [Code](https://github.com/Aryanch1/Mindmate-SI) |
 | **FridgeToMeal** | AI recipe app (React Native · Expo · TypeScript · Gemini · Firebase): type what is in your fridge and get recipes ranked by how much of each you already have — fights food waste | [▶ Live app](https://fridgetomeal.vercel.app) · [Code](https://github.com/Aryanch1/FridgeToMeal) |
 | **MediGuide** | Explains medicine labels in simple everyday words and builds a dose reminder schedule — for elderly people, parents and caregivers | [▶ Live app](https://mediguide-dusky.vercel.app) · [Code](https://github.com/Aryanch1/MediGuide) |
