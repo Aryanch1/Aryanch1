@@ -122,10 +122,53 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Instagram Agent Skill** | A Claude skill for running an Instagram account: content and engagement | [Code](https://github.com/Aryanch1/Instagram-Agent-Skill) |
 | **Building in the Open  — Substack** | My Substack publication - notes on building in the open | [Read on Substack](https://aryanmouli.substack.com) |
 | **Professional Edit Skills** | 5 Claude skills for professional video and photo editing | [Code](https://github.com/Aryanch1/Professional-Edit-Skills) |
+| **API-Doc-Writer** | Writes clear API documentation from endpoints or code: purpose, auth, parameters, examples, and errors. | [Code](https://github.com/Aryanch1/API-Doc-Writer) |
+| **Birthday-Writer** | Writes a warm, personal birthday message or short note for someone the user knows, in the tone the user asks for. | [Code](https://github.com/Aryanch1/Birthday-Writer) |
+| **Business-Name-Finder** | Suggests business name ideas from the idea, audience and tone the user gives, with a short check on each name. | [Code](https://github.com/Aryanch1/Business-Name-Finder) |
+| **Caption-Pop** | Writes short captions for a post, photo or short video in a tone the user picks, with one honest line that fits. | [Code](https://github.com/Aryanch1/Caption-Pop) |
+| **Code-Review-Quick** | A short, ten minute quick pass code review that returns only the three most important issues in a snippet. | [Code](https://github.com/Aryanch1/Code-Review-Quick) |
+| **Cold-Email-Craft** | Writes short, respectful cold outreach emails for referrals and opportunities. | [Code](https://github.com/Aryanch1/Cold-Email-Craft) |
+| **Cover-Letter-Craft** | Writes a tailored cover letter from a job post and the user's resume, in the user's own voice and never padded. | [Code](https://github.com/Aryanch1/Cover-Letter-Craft) |
+| **Customer-Reply-Craft** | Writes a polite, useful reply to a customer message or review, matching the tone the user asks for. | [Code](https://github.com/Aryanch1/Customer-Reply-Craft) |
+| **Daily-Skills-Help** | Explains how to use any of the daily skills and how to get Claude to run them on this account. | [Code](https://github.com/Aryanch1/Daily-Skills-Help) |
+| **Debug-Detective** | A structured debugging workflow that takes an error message, stack trace, or failing behaviour and works step by step to a root cause and a verified fix. | [Code](https://github.com/Aryanch1/Debug-Detective) |
+| **Docker-Helper** | Writes and explains Dockerfiles and docker compose files from what the user wants to run. | [Code](https://github.com/Aryanch1/Docker-Helper) |
+| **Error-Explainer** | Explains any error message in plain words: what it means, the most likely causes in order, and the concrete fix or check for each cause. | [Code](https://github.com/Aryanch1/Error-Explainer) |
+| **Festival-Offer-Planner** | Plans a festival or seasonal offer for a small shop, shaped to the shop's real margins. | [Code](https://github.com/Aryanch1/Festival-Offer-Planner) |
+| **Follow-Up-Writer** | Writes polite follow up messages for jobs, clients or sales, in the right tone and at the right time. | [Code](https://github.com/Aryanch1/Follow-Up-Writer) |
+| **Gift-Finder** | Gives gift ideas from who the person is, the occasion and the budget the user states. | [Code](https://github.com/Aryanch1/Gift-Finder) |
+| **Git-Commit-Craft** | Writes a clear commit message from a diff or a change summary, in the style the project already uses. | [Code](https://github.com/Aryanch1/Git-Commit-Craft) |
+| **Grocery-List-Smart** | Turns meal ideas, recipes or a rough shopping note into one organized grocery list grouped by store section. | [Code](https://github.com/Aryanch1/Grocery-List-Smart) |
+| **Home-Organizer** | Builds a room by room declutter plan broken into small daily steps of about 15 to 30 minutes. | [Code](https://github.com/Aryanch1/Home-Organizer) |
+| **Interview-Story-Bank** | Builds a bank of STAR interview stories from the user's real experience, mapped to the questions each story answers. | [Code](https://github.com/Aryanch1/Interview-Story-Bank) |
+| **Invoice-Note-Writer** | Writes the small notes that travel with invoices for a small business. | [Code](https://github.com/Aryanch1/Invoice-Note-Writer) |
+| **Job-Post-Decoder** | Translates a job posting into plain words: the real requirements, the nice to haves, and red flags worth checking. | [Code](https://github.com/Aryanch1/Job-Post-Decoder) |
+| **Linux-Coach** | Explains and builds Linux shell commands safely, with clear warnings before anything destructive. | [Code](https://github.com/Aryanch1/Linux-Coach) |
+| **Meal-Planner-Simple** | Plans a week of simple meals from the ingredients you already have, plus a short grocery list for what is missing. | [Code](https://github.com/Aryanch1/Meal-Planner-Simple) |
+| **Offer-Comparator** | Compares two job offers side by side on pay, growth, location, and terms, using only the numbers and terms the user supplies. | [Code](https://github.com/Aryanch1/Offer-Comparator) |
+| **Party-Planner** | Plans a small party end to end: a theme that fits the occasion, a simple food and drink list scaled to the guest count, two or three games or activities, a running timeline for the day, and a budget split across the parts. | [Code](https://github.com/Aryanch1/Party-Planner) |
+| **Pet-Care-Planner** | Builds a daily pet care routine from the pet type, age and the user's day: feeding times, walks or play, training or grooming moments, and quiet time. | [Code](https://github.com/Aryanch1/Pet-Care-Planner) |
+| **Plant-Care-Reminder** | Builds a simple watering and care schedule for the plants the user names, with plain care notes for each one: light, water rhythm, and one common problem to watch for. | [Code](https://github.com/Aryanch1/Plant-Care-Reminder) |
+| **Portfolio-Polish** | Reviews a portfolio or project page and gives concrete, ordered improvement steps: clarity, evidence, layout, and calls to action. | [Code](https://github.com/Aryanch1/Portfolio-Polish) |
+| **Price-Calculator** | Works out a selling price from the cost, the margin the user wants, and any platform or payment fees the user states, showing every step of the math. | [Code](https://github.com/Aryanch1/Price-Calculator) |
+| **Product-Desc-Writer** | Writes product descriptions from a shop owner's rough notes: benefits first in plain language, the true facts next, and honest claims only. | [Code](https://github.com/Aryanch1/Product-Desc-Writer) |
+| **Reel-Hook-Lab** | Plans the first 3 seconds of a Reel, TikTok or Short: hook formulas, on-screen text, and first-frame choice, so a viewer understands the payoff before they can scroll. | [Code](https://github.com/Aryanch1/Reel-Hook-Lab) |
+| **Refactor-Planner** | Plans a safe step-by-step refactor: current state, target state, small reversible steps with a test checkpoint after each, and a rollback note per step. | [Code](https://github.com/Aryanch1/Refactor-Planner) |
+| **Regex-Builder** | Builds and explains a regular expression from examples of what should and should not match, with test cases for every example supplied. | [Code](https://github.com/Aryanch1/Regex-Builder) |
+| **Resume-Bullet-Booster** | Strengthens resume bullets with strong action verbs and structure, using only the user's real work and real metrics, and flags bullets that need a fact before they can be improved. | [Code](https://github.com/Aryanch1/Resume-Bullet-Booster) |
+| **Review-Responder** | Writes calm, professional responses to customer reviews for a small business: grateful and specific for good reviews, and steady, non defensive and solution focused for bad ones, using only facts the owner supplies. | [Code](https://github.com/Aryanch1/Review-Responder) |
+| **Sales-Day-Summarizer** | Turns a shop's rough end of day sales notes into a clean summary: the day's totals exactly as the owner supplied them, best sellers as stated, payments split as stated, and any issues the notes mention, in a tidy format ready to save or share. | [Code](https://github.com/Aryanch1/Sales-Day-Summarizer) |
+| **Shop-Caption-Writer** | Writes product captions for a small shop in the shop's own voice, at three lengths for Instagram, Facebook and WhatsApp. | [Code](https://github.com/Aryanch1/Shop-Caption-Writer) |
+| **SQL-Helper** | Writes and explains SQL queries from a plain-words request and a schema: the query, a line-by-line explanation, and notes on assumptions and safety. | [Code](https://github.com/Aryanch1/SQL-Helper) |
+| **Study-Planner-Simple** | Builds a realistic study timetable from the subjects, the exam date and the honest daily hours the user gives. | [Code](https://github.com/Aryanch1/Study-Planner-Simple) |
+| **Test-Case-Writer** | Writes unit and edge test cases from a function description: happy paths, boundaries, invalid inputs, and expected results for each case. | [Code](https://github.com/Aryanch1/Test-Case-Writer) |
+| **Transition-Lab** | Picks and specifies video transitions — zoom, spin, blur, flash, and hard cut — with exact settings per editing app and guidance on when each transition fits. | [Code](https://github.com/Aryanch1/Transition-Lab) |
+| **Travel-Packer** | Builds a packing checklist from the destination, number of days, expected weather and planned activities the user gives. Groups items into carry, wear, documents, health and tech, and scales clothing to the trip length instead of listing everything the user owns. Use before any trip, long or short. | [Code](https://github.com/Aryanch1/Travel-Packer) |
+| **Trend-Radar** | Helps a creator spot and evaluate a rising sound or format trend and decide whether and how to join it honestly, with no fake metrics and no view promises. Use when a creator sees a trend and is unsure if it fits their account. | [Code](https://github.com/Aryanch1/Trend-Radar) |
+| **WhatsApp-Broadcast-Writer** | Writes short WhatsApp broadcast messages for a small shop: offers, new arrivals, shop updates and festival wishes, in the shop's voice, short enough to read at a glance and ending with one clear action. Uses only facts and offers the owner states. Use when a shop messages its customer list. | [Code](https://github.com/Aryanch1/WhatsApp-Broadcast-Writer) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
-
 **Languages**
 
 ![Languages](https://skillicons.dev/icons?i=java,python,ts,js,dart,kotlin,cpp,cs)
