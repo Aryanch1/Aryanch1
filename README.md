@@ -166,6 +166,8 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Travel-Packer** | Builds a packing checklist from the destination, number of days, expected weather and planned activities the user gives. Groups items into carry, wear, documents, health and tech, and scales clothing to the trip length instead of listing everything the user owns. Use before any trip, long or short. | [Code](https://github.com/Aryanch1/Travel-Packer) |
 | **Trend-Radar** | Helps a creator spot and evaluate a rising sound or format trend and decide whether and how to join it honestly, with no fake metrics and no view promises. Use when a creator sees a trend and is unsure if it fits their account. | [Code](https://github.com/Aryanch1/Trend-Radar) |
 | **WhatsApp-Broadcast-Writer** | Writes short WhatsApp broadcast messages for a small shop: offers, new arrivals, shop updates and festival wishes, in the shop's voice, short enough to read at a glance and ending with one clear action. Uses only facts and offers the owner states. Use when a shop messages its customer list. | [Code](https://github.com/Aryanch1/WhatsApp-Broadcast-Writer) |
+| **NOVA-3D-Demo** | NOVA, an interactive 3D product site built entirely in code with Three.js. No model files, no image files. | [▶ Live site](https://nova-3d-demo.vercel.app) · [Code](https://github.com/Aryanch1/NOVA-3D-Demo) |
+| **Marketing-Team-Skill** | A marketing team of 21 Claude skills: brand, content, social, ads, email, analytics, and more. | [Code](https://github.com/Aryanch1/Marketing-Team-Skill) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
