@@ -55,6 +55,8 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **FocusGarden** | Focus sessions that grow a virtual garden (React Native · Expo · TypeScript · Python · Gemini AI): tasks, streaks, session history, and an AI focus coach | [Code](https://github.com/Aryanch1/FocusGarden) |
+| **MCP-File-Text-Tools** | Python MCP server with PDF text extraction, CSV analysis and filtering, markdown conversion, and text statistics tools | [Code](https://github.com/Aryanch1/MCP-File-Text-Tools) |
 | **Daily-Skills-Pack-2026-12-10** | Daily Skills Pack — 50 Claude skills by Aryanmouli Cherupalli: teen editing, developer tools, job hunt, everyday helpers, and small business skills, each trial tested | [Code](https://github.com/Aryanch1/Daily-Skills-Pack-2026-12-10) |
 | **WaterWise** | Daily hydration companion (React Native · Expo · TypeScript · Gemini AI · Python): log drinks, follow a personal daily goal, keep a streak, and get short plain tips from an AI hydration coach | [Code](https://github.com/Aryanch1/WaterWise) |
 | **Code-Reviewer** | A Claude Skill that reviews code for bugs, style, and security issues with fixes, plus a Python quick scan checker with tests | [Code](https://github.com/Aryanch1/Code-Reviewer) |
