@@ -270,6 +270,8 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Vibe-Code-Ship-Check** | Runs a pre ship check on vibe coded software, covering tests, secrets, error handling, and what was never verified | [Code](https://github.com/Aryanch1/Vibe-Code-Ship-Check) |
 | **Visual-Search-Optimizer** | Improves product and place photos for visual and multimodal search, with file, caption, and context checks | [Code](https://github.com/Aryanch1/Visual-Search-Optimizer) |
 | **Voice-Agent-Qa** | Checks a voice agent transcript for long sentences, missing confirmations, and dead ends, and lists fixes in priority order | [Code](https://github.com/Aryanch1/Voice-Agent-Qa) |
+| **Voice-Agent-Script** | Writes a spoken script for a phone or voice agent, with short sentences, confirmations, and repair lines for mishearing | [Code](https://github.com/Aryanch1/Voice-Agent-Script) |
+| **Zero-Click-Content** | Rewrites content so it still helps and earns trust when AI answers show the summary and nobody clicks through | [Code](https://github.com/Aryanch1/Zero-Click-Content) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
