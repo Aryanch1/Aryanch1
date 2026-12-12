@@ -222,6 +222,44 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Vendor-Comparison-Sheet** | Builds a vendor comparison table and scoring guide | [Code](https://github.com/Aryanch1/Vendor-Comparison-Sheet) |
 | **Webinar-Outline-Planner** | Builds a timed webinar outline | [Code](https://github.com/Aryanch1/Webinar-Outline-Planner) |
 | **Work-Sample-Planner** | Plans a small work sample project for a job application | [Code](https://github.com/Aryanch1/Work-Sample-Planner) |
+| **After-Hours-Booking-Flow** | Designs an after hours booking flow for a local service business, from the first tap to a confirmed slot | [Code](https://github.com/Aryanch1/After-Hours-Booking-Flow) |
+| **Agent-Cost-Router** | Routes each agent task to the cheapest model that can do it well, with a cost estimate per task | [Code](https://github.com/Aryanch1/Agent-Cost-Router) |
+| **Agent-Eval-Scorecard** | Scores an AI agent on a small set of real tasks, with pass criteria, failure notes, and a repeat run plan | [Code](https://github.com/Aryanch1/Agent-Eval-Scorecard) |
+| **Agent-Friendly-Docs** | Rewrites docs so coding agents can use them, with short pages, clear headings, and copy ready examples | [Code](https://github.com/Aryanch1/Agent-Friendly-Docs) |
+| **Agent-Guardrail-Check** | Checks an AI agent setup for missing guardrails, such as approval steps, spending limits, and stop rules | [Code](https://github.com/Aryanch1/Agent-Guardrail-Check) |
+| **Agent-Handoff-Planner** | Plans a clean handoff between two agents or an agent and a person, with state, open questions, and next steps | [Code](https://github.com/Aryanch1/Agent-Handoff-Planner) |
+| **Agent-Job-Hunt-Board** | Builds a simple board for an agent era job hunt, tracking target roles, proof projects, and outreach | [Code](https://github.com/Aryanch1/Agent-Job-Hunt-Board) |
+| **Agent-Memory-Mapper** | Maps what an AI agent should remember, forget, and ask about again, with a simple memory table | [Code](https://github.com/Aryanch1/Agent-Memory-Mapper) |
+| **Ai-Answer-Snippet** | Rewrites a page section into a short, direct answer that AI search can quote, with the key fact first | [Code](https://github.com/Aryanch1/Ai-Answer-Snippet) |
+| **Ai-Clone-Consent-Check** | Checks consent before cloning a person's voice, face, or writing style, with a written permission record | [Code](https://github.com/Aryanch1/Ai-Clone-Consent-Check) |
+| **Ai-Overview-Recovery** | Diagnoses why a page lost clicks to AI Overviews and plans content changes to win back useful traffic | [Code](https://github.com/Aryanch1/Ai-Overview-Recovery) |
+| **Ai-Search-Query-Fanout** | Expands one topic into the sub questions AI search is likely to ask, then maps content to each one | [Code](https://github.com/Aryanch1/Ai-Search-Query-Fanout) |
+| **Automation-Roi-Calc** | Estimates whether an automation is worth building, with time saved, build cost, and payback in weeks | [Code](https://github.com/Aryanch1/Automation-Roi-Calc) |
+| **Brand-Mention-Tracker** | Tracks where a brand is mentioned in AI answers and search results, with a simple weekly log | [Code](https://github.com/Aryanch1/Brand-Mention-Tracker) |
+| **Context-Budget-Planner** | Plans how to spend a model's context window across instructions, files, and history, without waste | [Code](https://github.com/Aryanch1/Context-Budget-Planner) |
+| **Creator-Rate-Card** | Builds a clear rate card for a creator, with packages, usage rights, revisions, and rush fees | [Code](https://github.com/Aryanch1/Creator-Rate-Card) |
+| **Daily-Skills-Help-3** | Helps a non coder choose the right daily skill for a job and shows the first prompt to paste | [Code](https://github.com/Aryanch1/Daily-Skills-Help-3) |
+| **Demo-Led-Pitch** | Turns a product pitch into a short live demo script, with the problem, the moment of value, and the ask | [Code](https://github.com/Aryanch1/Demo-Led-Pitch) |
+| **Digital-Product-Funnel** | Plans a simple funnel for a digital product, from free content to checkout, with one offer per step | [Code](https://github.com/Aryanch1/Digital-Product-Funnel) |
+| **Entity-Profile-Builder** | Builds a consistent entity profile for a person or business so search and AI answers describe them right, with one source of truth | [Code](https://github.com/Aryanch1/Entity-Profile-Builder) |
+| **Faceless-Batch-Planner** | Plans a week of faceless short videos in one batch, with hooks, scripts, visuals, and posting order | [Code](https://github.com/Aryanch1/Faceless-Batch-Planner) |
+| **Faceless-Niche-Picker** | Picks a faceless content niche from the user's skills, time, and monetisation path, with a scored shortlist | [Code](https://github.com/Aryanch1/Faceless-Niche-Picker) |
+| **Faq-Schema-Builder** | Turns real customer questions into FAQ content and schema ready text, without inventing answers | [Code](https://github.com/Aryanch1/Faq-Schema-Builder) |
+| **Generative-Ui-Planner** | Plans where an app should generate UI on the fly instead of shipping fixed screens, with guardrails | [Code](https://github.com/Aryanch1/Generative-Ui-Planner) |
+| **Geo-Citation-Audit** | Audits whether AI answers cite a site, and lists the content and entity fixes that raise citation odds | [Code](https://github.com/Aryanch1/Geo-Citation-Audit) |
+| **Invoice-Chase-Polite** | Writes polite invoice reminder messages that get paid without damaging the client relationship | [Code](https://github.com/Aryanch1/Invoice-Chase-Polite) |
+| **Lead-Speed-Responder** | Writes fast first replies to new leads, with a qualifying question and a clear next step | [Code](https://github.com/Aryanch1/Lead-Speed-Responder) |
+| **Live-Shopping-Runner** | Plans and runs a live shopping session, with product order, talking points, and offer timing | [Code](https://github.com/Aryanch1/Live-Shopping-Runner) |
+| **Llms-Txt-Drafter** | Drafts an llms.txt file that points AI tools to a site's most important pages, in a clean short format | [Code](https://github.com/Aryanch1/Llms-Txt-Drafter) |
+| **Local-Offer-Landing** | Writes a local offer landing page with the service, area, proof, price cue, and one clear call to action | [Code](https://github.com/Aryanch1/Local-Offer-Landing) |
+| **Mcp-Tool-Picker** | Picks which MCP tools an agent actually needs for a job, and cuts the rest to save context and risk | [Code](https://github.com/Aryanch1/Mcp-Tool-Picker) |
+| **Micro-Saas-Validator** | Validates a micro SaaS idea with a landing page test, a price check, and a kill or continue decision | [Code](https://github.com/Aryanch1/Micro-Saas-Validator) |
+| **Missed-Call-Recovery** | Writes the text back and follow up flow that recovers missed calls for a local business | [Code](https://github.com/Aryanch1/Missed-Call-Recovery) |
+| **Multi-Agent-Roster** | Splits one job across a small team of specialised agents, with a role, input, output, and owner check | [Code](https://github.com/Aryanch1/Multi-Agent-Roster) |
+| **Niche-Agency-Offer** | Sharpens a general AI agency offer into one niche, one problem, and one measurable outcome, with a one line pitch | [Code](https://github.com/Aryanch1/Niche-Agency-Offer) |
+| **Prompt-To-Spec-Writer** | Turns a vague prompt or idea into a clear build spec an agent or developer can follow without guessing | [Code](https://github.com/Aryanch1/Prompt-To-Spec-Writer) |
+| **Quote-Followup-Sequence** | Writes a polite 3 step follow up sequence for a quote that has gone quiet, spaced over days the user chooses | [Code](https://github.com/Aryanch1/Quote-Followup-Sequence) |
+| **Repo-For-Agents-Audit** | Audits a code repo for whether coding agents can work in it, checking instructions, tests, structure, and hidden traps | [Code](https://github.com/Aryanch1/Repo-For-Agents-Audit) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
