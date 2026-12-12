@@ -260,6 +260,16 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Prompt-To-Spec-Writer** | Turns a vague prompt or idea into a clear build spec an agent or developer can follow without guessing | [Code](https://github.com/Aryanch1/Prompt-To-Spec-Writer) |
 | **Quote-Followup-Sequence** | Writes a polite 3 step follow up sequence for a quote that has gone quiet, spaced over days the user chooses | [Code](https://github.com/Aryanch1/Quote-Followup-Sequence) |
 | **Repo-For-Agents-Audit** | Audits a code repo for whether coding agents can work in it, checking instructions, tests, structure, and hidden traps | [Code](https://github.com/Aryanch1/Repo-For-Agents-Audit) |
+| **Shorts-Funnel-Planner** | Plans Shorts as a funnel top that leads viewers to a long video or product, instead of treating Shorts as the whole business | [Code](https://github.com/Aryanch1/Shorts-Funnel-Planner) |
+| **Skill-Pack-Pricing-Prep** | Prepares a pricing decision sheet for a skill pack, with costs, comparable formats, and questions, but never sets the price | [Code](https://github.com/Aryanch1/Skill-Pack-Pricing-Prep) |
+| **Slideshow-Post-Builder** | Builds a swipe slideshow post slide by slide, with one idea per slide and a save worthy final slide | [Code](https://github.com/Aryanch1/Slideshow-Post-Builder) |
+| **Smb-Ai-Stack-Picker** | Picks a small, affordable AI tool stack for a small business from its jobs to be done, and cuts tools it does not need | [Code](https://github.com/Aryanch1/Smb-Ai-Stack-Picker) |
+| **Token-Compression-Check** | Checks a long prompt or document for waste and compresses it while keeping every fact, number, and instruction intact | [Code](https://github.com/Aryanch1/Token-Compression-Check) |
+| **Ugc-Brief-Writer** | Writes a clear brief for a UGC creator, with hook, must say points, must not say points, and delivery specs | [Code](https://github.com/Aryanch1/Ugc-Brief-Writer) |
+| **Ugc-Creator-Outreach** | Writes short outreach messages to UGC creators, with rate ask, usage rights ask, and a polite follow up | [Code](https://github.com/Aryanch1/Ugc-Creator-Outreach) |
+| **Vibe-Code-Ship-Check** | Runs a pre ship check on vibe coded software, covering tests, secrets, error handling, and what was never verified | [Code](https://github.com/Aryanch1/Vibe-Code-Ship-Check) |
+| **Visual-Search-Optimizer** | Improves product and place photos for visual and multimodal search, with file, caption, and context checks | [Code](https://github.com/Aryanch1/Visual-Search-Optimizer) |
+| **Voice-Agent-Qa** | Checks a voice agent transcript for long sentences, missing confirmations, and dead ends, and lists fixes in priority order | [Code](https://github.com/Aryanch1/Voice-Agent-Qa) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
