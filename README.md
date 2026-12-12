@@ -170,6 +170,56 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Marketing-Team-Skill** | A marketing team of 21 Claude skills: brand, content, social, ads, email, analytics, and more. | [Code](https://github.com/Aryanch1/Marketing-Team-Skill) |
 | **SleepTide** | Calm sleep companion (React Native · Expo · TypeScript · Java Spring Boot): nightly wind-down checklist, sleep logging, night history, and an AI sleep coach | [▶ Live site](https://sleeptide.vercel.app) · [Code](https://github.com/Aryanch1/SleepTide) |
 | **Resume-JD-Matcher** | TypeScript tool that scores how well a resume matches a job description, skill by skill, with an honest gap report | [Code](https://github.com/Aryanch1/Resume-JD-Matcher) |
+| **API-Error-Designer** | Designs consistent API error responses with codes, messages and examples | [Code](https://github.com/Aryanch1/API-Error-Designer) |
+| **Accessibility-Checker** | Checks copy and design notes against practical accessibility basics | [Code](https://github.com/Aryanch1/Accessibility-Checker) |
+| **Alt-Text-Writer** | Writes clear alt text for images for accessibility and SEO | [Code](https://github.com/Aryanch1/Alt-Text-Writer) |
+| **Business-Pitch-Deck-Outline** | Builds a pitch deck outline slide by slide | [Code](https://github.com/Aryanch1/Business-Pitch-Deck-Outline) |
+| **Car-Maintenance-Tracker** | Builds a car maintenance schedule and log template | [Code](https://github.com/Aryanch1/Car-Maintenance-Tracker) |
+| **Career-Pivot-Planner** | Builds a step by step career pivot plan | [Code](https://github.com/Aryanch1/Career-Pivot-Planner) |
+| **Changelog-Writer** | Writes a clean changelog entry from a list of changes | [Code](https://github.com/Aryanch1/Changelog-Writer) |
+| **Code-Comment-Explainer** | Explains a code snippet and writes clear comments for it | [Code](https://github.com/Aryanch1/Code-Comment-Explainer) |
+| **Content-Calendar-30** | Builds a 30 day content calendar across pillars | [Code](https://github.com/Aryanch1/Content-Calendar-30) |
+| **Customer-Feedback-Survey-Builder** | Builds a short customer feedback survey | [Code](https://github.com/Aryanch1/Customer-Feedback-Survey-Builder) |
+| **Daily-Skills-Help-2** | Lists every command in the 2026-12-11 fifty skill pack | [Code](https://github.com/Aryanch1/Daily-Skills-Help-2) |
+| **Database-Index-Advisor** | Suggests database indexes from a schema and query patterns | [Code](https://github.com/Aryanch1/Database-Index-Advisor) |
+| **Declutter-30-Day** | Creates a gentle 30 day declutter plan | [Code](https://github.com/Aryanch1/Declutter-30-Day) |
+| **Dependency-Upgrade-Planner** | Plans a safe dependency upgrade in steps | [Code](https://github.com/Aryanch1/Dependency-Upgrade-Planner) |
+| **Document-Expiry-Reminder-Planner** | Plans reminder dates for document renewals | [Code](https://github.com/Aryanch1/Document-Expiry-Reminder-Planner) |
+| **Ebook-Outline-Builder** | Builds a chapter by chapter ebook outline | [Code](https://github.com/Aryanch1/Ebook-Outline-Builder) |
+| **Emergency-Kit-Planner** | Builds a home emergency kit list | [Code](https://github.com/Aryanch1/Emergency-Kit-Planner) |
+| **Env-File-Auditor** | Audits environment variable names for naming and grouping | [Code](https://github.com/Aryanch1/Env-File-Auditor) |
+| **Family-Chore-Roster** | Creates a fair weekly family chore roster | [Code](https://github.com/Aryanch1/Family-Chore-Roster) |
+| **Incident-Postmortem-Writer** | Writes a blameless incident postmortem | [Code](https://github.com/Aryanch1/Incident-Postmortem-Writer) |
+| **Interview-Question-Bank** | Builds a practice question bank for a role | [Code](https://github.com/Aryanch1/Interview-Question-Bank) |
+| **Inventory-Reorder-Planner** | Calculates reorder points and quantities | [Code](https://github.com/Aryanch1/Inventory-Reorder-Planner) |
+| **Livestream-Run-Sheet** | Creates a minute by minute livestream run sheet | [Code](https://github.com/Aryanch1/Livestream-Run-Sheet) |
+| **Local-SEO-Checklist** | Gives a local SEO checklist for a local business | [Code](https://github.com/Aryanch1/Local-SEO-Checklist) |
+| **Loyalty-Program-Planner** | Designs a simple loyalty program for a small business | [Code](https://github.com/Aryanch1/Loyalty-Program-Planner) |
+| **Meeting-Cost-Calculator** | Calculates the cost of a meeting and suggests cheaper formats | [Code](https://github.com/Aryanch1/Meeting-Cost-Calculator) |
+| **Mentor-Request-Writer** | Writes a respectful mentor request message | [Code](https://github.com/Aryanch1/Mentor-Request-Writer) |
+| **Moving-Checklist-Builder** | Builds a week by week moving home checklist | [Code](https://github.com/Aryanch1/Moving-Checklist-Builder) |
+| **Newsletter-Section-Planner** | Plans one newsletter issue into sections | [Code](https://github.com/Aryanch1/Newsletter-Section-Planner) |
+| **Onboarding-Week-Planner** | Plans a new joiner's first week day by day | [Code](https://github.com/Aryanch1/Onboarding-Week-Planner) |
+| **Password-Hygiene-Checklist** | Gives a personal password and account hygiene checklist | [Code](https://github.com/Aryanch1/Password-Hygiene-Checklist) |
+| **Podcast-Show-Notes-Writer** | Turns episode notes into structured show notes | [Code](https://github.com/Aryanch1/Podcast-Show-Notes-Writer) |
+| **Portfolio-Case-Study-Writer** | Writes a portfolio case study from a project | [Code](https://github.com/Aryanch1/Portfolio-Case-Study-Writer) |
+| **Press-Kit-Writer** | Assembles a one page press kit outline | [Code](https://github.com/Aryanch1/Press-Kit-Writer) |
+| **Promotion-Case-Builder** | Builds a promotion case document outline | [Code](https://github.com/Aryanch1/Promotion-Case-Builder) |
+| **Readme-Polisher** | Restructures a rough README into a clear README | [Code](https://github.com/Aryanch1/Readme-Polisher) |
+| **Reference-Request-Writer** | Writes a polite reference request message | [Code](https://github.com/Aryanch1/Reference-Request-Writer) |
+| **Refund-Policy-Writer** | Writes a clear, fair refund policy draft | [Code](https://github.com/Aryanch1/Refund-Policy-Writer) |
+| **Release-Notes-Writer** | Writes user facing release notes in plain language | [Code](https://github.com/Aryanch1/Release-Notes-Writer) |
+| **Resignation-Letter-Writer** | Writes a professional, warm resignation letter | [Code](https://github.com/Aryanch1/Resignation-Letter-Writer) |
+| **Seasonal-Menu-Planner** | Plans a seasonal menu for a cafe or restaurant | [Code](https://github.com/Aryanch1/Seasonal-Menu-Planner) |
+| **Skills-Gap-Planner** | Compares current skills to a target role and plans the gaps | [Code](https://github.com/Aryanch1/Skills-Gap-Planner) |
+| **Speaker-Bio-Crafter** | Writes speaker bios in 25, 50 and 100 word versions | [Code](https://github.com/Aryanch1/Speaker-Bio-Crafter) |
+| **Staff-Rota-Planner** | Builds a weekly staff rota from availability and cover rules | [Code](https://github.com/Aryanch1/Staff-Rota-Planner) |
+| **Subscription-Audit-Helper** | Audits subscriptions for duplicates and unused items | [Code](https://github.com/Aryanch1/Subscription-Audit-Helper) |
+| **Tech-Debt-Tracker** | Turns tech debt items into a prioritised tracker | [Code](https://github.com/Aryanch1/Tech-Debt-Tracker) |
+| **Utility-Bill-Decoder** | Explains a utility bill in plain language | [Code](https://github.com/Aryanch1/Utility-Bill-Decoder) |
+| **Vendor-Comparison-Sheet** | Builds a vendor comparison table and scoring guide | [Code](https://github.com/Aryanch1/Vendor-Comparison-Sheet) |
+| **Webinar-Outline-Planner** | Builds a timed webinar outline | [Code](https://github.com/Aryanch1/Webinar-Outline-Planner) |
+| **Work-Sample-Planner** | Plans a small work sample project for a job application | [Code](https://github.com/Aryanch1/Work-Sample-Planner) |
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
@@ -252,3 +302,4 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>
+
