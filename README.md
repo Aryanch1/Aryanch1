@@ -275,6 +275,57 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Voice-Agent-Qa** | Checks a voice agent transcript for long sentences, missing confirmations, and dead ends, and lists fixes in priority order | [Code](https://github.com/Aryanch1/Voice-Agent-Qa) |
 | **Voice-Agent-Script** | Writes a spoken script for a phone or voice agent, with short sentences, confirmations, and repair lines for mishearing | [Code](https://github.com/Aryanch1/Voice-Agent-Script) |
 | **Zero-Click-Content** | Rewrites content so it still helps and earns trust when AI answers show the summary and nobody clicks through | [Code](https://github.com/Aryanch1/Zero-Click-Content) |
+| **Agent-Checkpoint-Planner** | Plans checkpoints in a long agent run so work can pause, resume, and be audited without restarting from zero. | [Code](https://github.com/Aryanch1/Agent-Checkpoint-Planner) |
+| **Agent-Debate-Referee** | Runs a structured debate between two agent answers and picks a winner with scored reasons, keeping the losing points worth saving. | [Code](https://github.com/Aryanch1/Agent-Debate-Referee) |
+| **Agent-Escalation-Ladder** | Builds an escalation ladder for agent failures, from auto fix to human review, with triggers at each rung. | [Code](https://github.com/Aryanch1/Agent-Escalation-Ladder) |
+| **Agent-Queue-Triage** | Triages a queue of agent tasks by urgency, effort, and risk, and orders the queue with a reason per task. | [Code](https://github.com/Aryanch1/Agent-Queue-Triage) |
+| **Agent-Retry-Policy-Writer** | Writes a retry policy for an agent step, with attempt limits, backoff, and a stop and escalate rule so loops cannot run forever. | [Code](https://github.com/Aryanch1/Agent-Retry-Policy-Writer) |
+| **Agent-Standup-Summarizer** | Turns logs from several agents into a short standup summary with done, blocked, and next items per agent. | [Code](https://github.com/Aryanch1/Agent-Standup-Summarizer) |
+| **Ai-Broll-Shot-List** | Builds an AI b roll shot list for a video, with prompt wording per shot, duration, and where each shot sits in the edit. | [Code](https://github.com/Aryanch1/Ai-Broll-Shot-List) |
+| **Ai-Privacy-Settings-Auditor** | Audits AI app privacy settings with a checklist of data sharing, history, and training toggles to review, in plain language. | [Code](https://github.com/Aryanch1/Ai-Privacy-Settings-Auditor) |
+| **Ai-Search-Visibility-Log** | Sets up a weekly visibility log for AI search, recording prompts tested, answers seen, and citations gained or lost. | [Code](https://github.com/Aryanch1/Ai-Search-Visibility-Log) |
+| **Ai-Shopping-Feed-Optimizer** | Optimizes a product feed for AI shopping answers, checking titles, attributes, and price clarity without inventing product facts. | [Code](https://github.com/Aryanch1/Ai-Shopping-Feed-Optimizer) |
+| **Ai-Video-Dub-Planner** | Plans dubbing a video into other languages, with script timing, voice choice notes, and disclosure wording for AI voices. | [Code](https://github.com/Aryanch1/Ai-Video-Dub-Planner) |
+| **Answer-First-Page-Rewriter** | Rewrites a page to lead with a direct answer, then proof, then detail, so AI search and busy readers both get the point fast. | [Code](https://github.com/Aryanch1/Answer-First-Page-Rewriter) |
+| **Bill-Negotiation-Script-Writer** | Writes a polite bill negotiation script for a call, with opening, ask, fallback, and a note to confirm any saving in writing. | [Code](https://github.com/Aryanch1/Bill-Negotiation-Script-Writer) |
+| **Brand-Voice-For-Ai-Answers** | Writes a short brand voice sheet so AI answers and generated copy describe a business in the same tone everywhere. | [Code](https://github.com/Aryanch1/Brand-Voice-For-Ai-Answers) |
+| **Chrome-Devtools-Mcp-Guide** | Plans how to use Chrome DevTools MCP style checks for a web app, covering performance, network, and console audits in order. | [Code](https://github.com/Aryanch1/Chrome-Devtools-Mcp-Guide) |
+| **Citation-Source-Builder** | Builds a citable source page from facts the user supplies, with clear headings, dates, and a summary AI systems can quote. | [Code](https://github.com/Aryanch1/Citation-Source-Builder) |
+| **Context-Diet-Planner** | Cuts wasted context in an agent run by ranking what to keep, summarise, or drop, without losing facts or instructions. | [Code](https://github.com/Aryanch1/Context-Diet-Planner) |
+| **Creator-Dub-Qa-Checker** | Checks a dubbed video script for timing drift, untranslated lines, and meaning changes before publishing. | [Code](https://github.com/Aryanch1/Creator-Dub-Qa-Checker) |
+| **Daily-Money-Checkin-Coach** | Runs a two minute daily money check in, reviewing yesterday spending the user reports and setting one small action for today. | [Code](https://github.com/Aryanch1/Daily-Money-Checkin-Coach) |
+| **Daily-Skills-Help-4** | Lists every command in the 2026-12-13 fifty skill pack grouped by theme, with one line per skill, so the user can find the right skill fast. | [Code](https://github.com/Aryanch1/Daily-Skills-Help-4) |
+| **Dev-Agent-Onboarding** | Writes an onboarding brief for a coding agent joining a repo, covering build commands, test rules, and off limits areas. | [Code](https://github.com/Aryanch1/Dev-Agent-Onboarding) |
+| **Elder-Voice-Reminder-Planner** | Plans spoken reminders for an older family member, with large print backup, simple wording, and a family check in step. | [Code](https://github.com/Aryanch1/Elder-Voice-Reminder-Planner) |
+| **Geo-Topic-Cluster-Mapper** | Maps a topic cluster for AI search, with a pillar answer and supporting questions that AI systems can cite. | [Code](https://github.com/Aryanch1/Geo-Topic-Cluster-Mapper) |
+| **Harness-Test-Builder** | Builds a small test harness for an agent, with repeatable cases, expected checks, and a pass threshold before release. | [Code](https://github.com/Aryanch1/Harness-Test-Builder) |
+| **Home-Voice-Routine-Builder** | Builds morning and evening voice routines for a home assistant, with spoken prompts, confirmations, and a quiet hours rule. | [Code](https://github.com/Aryanch1/Home-Voice-Routine-Builder) |
+| **Live-Commerce-Host-Coach** | Coaches a live shopping host with pacing, product talk tracks, and calm replies to tough live comments. | [Code](https://github.com/Aryanch1/Live-Commerce-Host-Coach) |
+| **Local-Geo-Landing-Builder** | Outlines a local landing page built for AI search citation, with direct answers, service facts, and area proof the user supplies. | [Code](https://github.com/Aryanch1/Local-Geo-Landing-Builder) |
+| **Local-Inference-Buying-Guide** | Compares local AI hardware options from specs the user supplies, with a plain verdict on what each can run on device. | [Code](https://github.com/Aryanch1/Local-Inference-Buying-Guide) |
+| **Local-Model-Router** | Routes tasks between local on device models and cloud models by privacy, speed, and difficulty, using rules the user sets. | [Code](https://github.com/Aryanch1/Local-Model-Router) |
+| **Mcp-Connector-Mapper** | Maps which MCP connectors a workflow needs, what data each touches, and which can be removed to reduce risk. | [Code](https://github.com/Aryanch1/Mcp-Connector-Mapper) |
+| **Mcp-Security-Auditor** | Audits an MCP setup for over broad tool access, secret exposure, and missing approval gates, with fixes in priority order. | [Code](https://github.com/Aryanch1/Mcp-Security-Auditor) |
+| **Mcp-Server-Scaffolder** | Scaffolds a plan for a new MCP server, with tools list, input schemas in words, auth needs, and test cases before coding. | [Code](https://github.com/Aryanch1/Mcp-Server-Scaffolder) |
+| **Model-Benchmark-Runner** | Designs a fair benchmark run across models on the same tasks, with scoring rules fixed before results are seen. | [Code](https://github.com/Aryanch1/Model-Benchmark-Runner) |
+| **Multi-Agent-Retro** | Runs a retrospective on a finished multi agent job, listing what worked, what wasted time, and one change for next time. | [Code](https://github.com/Aryanch1/Multi-Agent-Retro) |
+| **On-Device-Ai-Task-Picker** | Picks which everyday tasks to run on device for privacy and speed, and which need the cloud, with a reason per task. | [Code](https://github.com/Aryanch1/On-Device-Ai-Task-Picker) |
+| **Parallel-Agent-Coordinator** | Coordinates agents working in parallel on shared files, with ownership zones and a conflict check before merging. | [Code](https://github.com/Aryanch1/Parallel-Agent-Coordinator) |
+| **Podcast-Clip-Miner** | Finds clip worthy moments in a podcast transcript, with timestamps, titles, and why each clip can stand alone. | [Code](https://github.com/Aryanch1/Podcast-Clip-Miner) |
+| **Review-To-Content-Converter** | Turns real customer reviews the user supplies into content ideas and FAQ answers, quoting only what the reviews say. | [Code](https://github.com/Aryanch1/Review-To-Content-Converter) |
+| **Scroll-Stopper-Opener** | Writes the first three seconds of a short video as an on screen line and spoken line pair, tested against the video topic. | [Code](https://github.com/Aryanch1/Scroll-Stopper-Opener) |
+| **Search-Intent-Gap-Finder** | Finds intent gaps in existing content, where a page answers the wrong question, and lists the missing pages to write. | [Code](https://github.com/Aryanch1/Search-Intent-Gap-Finder) |
+| **Stream-Highlight-Reel-Planner** | Plans a highlight reel from a long stream, picking moments, order, and captions without inventing moments not in the log. | [Code](https://github.com/Aryanch1/Stream-Highlight-Reel-Planner) |
+| **Swarm-Task-Planner** | Plans a swarm of small agents for one job, with task slices, shared state rules, and a merge step so parallel work does not collide. | [Code](https://github.com/Aryanch1/Swarm-Task-Planner) |
+| **Token-Budget-Alert** | Sets token budget alerts for a project, with daily caps, warning points, and what to trim when a cap is hit. | [Code](https://github.com/Aryanch1/Token-Budget-Alert) |
+| **Travel-Voice-Translator-Kit** | Builds a travel voice translation kit with key phrases, pronunciation notes, and offline backup cards for a trip. | [Code](https://github.com/Aryanch1/Travel-Voice-Translator-Kit) |
+| **Vertical-Video-Reframer** | Plans reframing a wide video to vertical, with subject tracking notes, safe zones for text, and crop choices per scene. | [Code](https://github.com/Aryanch1/Vertical-Video-Reframer) |
+| **Video-Translation-Localizer** | Localizes a video script for another culture, adapting idioms, units, and references while keeping the original meaning. | [Code](https://github.com/Aryanch1/Video-Translation-Localizer) |
+| **Voice-Note-To-Task-Converter** | Converts a voice note transcript into tasks with owners and due dates only where the transcript states them. | [Code](https://github.com/Aryanch1/Voice-Note-To-Task-Converter) |
+| **Voiceover-Pacing-Editor** | Edits a voiceover script for pacing, marking pauses, emphasis, and cuts so a 60 second read actually fits 60 seconds. | [Code](https://github.com/Aryanch1/Voiceover-Pacing-Editor) |
+| **Workflow-Branch-Designer** | Designs branching agent workflows with clear if then paths, fallbacks, and human gates at risky branches. | [Code](https://github.com/Aryanch1/Workflow-Branch-Designer) |
+| **Zero-Click-Offer-Designer** | Designs an offer that still converts when AI answers give the summary away, using a free check, tool, or sample as the next step. | [Code](https://github.com/Aryanch1/Zero-Click-Offer-Designer) |
+
 ---
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
