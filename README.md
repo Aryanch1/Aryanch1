@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **Study Material QA** | Answers questions over your study material with chunk citations — TypeScript RAG tool, no API key needed (TypeScript · Node) | [GitHub](https://github.com/Aryanch1/Study-Material-QA) |
 | **FoodBridge** | Find nearby food pantries and community fridges, build a donation bag, pick a volunteer shift, and draft a kind help request with AI (React Native · Expo · TypeScript · Gemini AI · Python) | [GitHub](https://github.com/Aryanch1/FoodBridge) | 
 | **Model Cost Calculator** | Compare LLM models by price, speed, and context for a given workload (Python CLI and library with tests) | [GitHub](https://github.com/Aryanch1/Model-Cost-Calculator) | 
  **RenewRadar** | Document expiry tracker (React Native · Expo · TypeScript · Java · Spring Boot · Gemini AI): passports, licences, registrations and insurance on one twelve month timeline with the days left, a clear status on every document, and a plain AI renewal guide for each one | [Code](https://github.com/Aryanch1/RenewRadar) |
