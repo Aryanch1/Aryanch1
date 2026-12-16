@@ -55,6 +55,9 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **HeatShield** | Heat safety companion for outdoor workers: feels-like heat risk, hourly heat timeline, shade break and water plan, plain-words AI coach (React Native, Expo, TypeScript, Python, Gemini AI) | [GitHub](https://github.com/Aryanch1/HeatShield) |
+| **LLM Evaluation Harness** | LLM evaluation harness in Java: golden set scoring with exact match, keyword coverage, similarity and latency, pluggable model adapters, CI-ready exit codes | [GitHub](https://github.com/Aryanch1/LLM-Evaluation-Harness) |
+| **Daily Skills Pack 2026 12 16** | Fifty new agent, creator, automation, brand and solopreneur skills built and trial tested on 2026-12-16, with a help skill listing every command | [GitHub](https://github.com/Aryanch1/Daily-Skills-Pack-2026-12-16) |
 | **DayPilot Agent** | A Jarvis style personal assistant agent that plans your day from plain language commands (Python) | [GitHub](https://github.com/Aryanch1/DayPilot-Agent) |
 | **Study Material QA** | Answers questions over your study material with chunk citations — TypeScript RAG tool, no API key needed (TypeScript · Node) | [GitHub](https://github.com/Aryanch1/Study-Material-QA) |
 | **FoodBridge** | Find nearby food pantries and community fridges, build a donation bag, pick a volunteer shift, and draft a kind help request with AI (React Native · Expo · TypeScript · Gemini AI · Python) | [GitHub](https://github.com/Aryanch1/FoodBridge) |
