@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **DayPilot Agent** | A Jarvis style personal assistant agent that plans your day from plain language commands (Python) | [GitHub](https://github.com/Aryanch1/DayPilot-Agent) |
 | **Study Material QA** | Answers questions over your study material with chunk citations — TypeScript RAG tool, no API key needed (TypeScript · Node) | [GitHub](https://github.com/Aryanch1/Study-Material-QA) |
 | **FoodBridge** | Find nearby food pantries and community fridges, build a donation bag, pick a volunteer shift, and draft a kind help request with AI (React Native · Expo · TypeScript · Gemini AI · Python) | [GitHub](https://github.com/Aryanch1/FoodBridge) |
 | **LendLoop** | Neighbors lend and borrow everyday items, track loans and return days, and AI drafts the borrow request, thank you and gentle return reminder (React Native · Expo · TypeScript · Gemini AI · Java Spring Boot) | [GitHub](https://github.com/Aryanch1/LendLoop) |
