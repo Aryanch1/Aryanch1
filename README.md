@@ -55,6 +55,26 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub](https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
+| **Agent Daily Briefing Designer** | Designs a 2-minute daily agent briefing: yesterday done, today risks, approvals waiting, one decision needed. | [GitHub](https://github.com/Aryanch1/Agent-Daily-Briefing-Designer) |
+| **Agent Dry Run Report Writer** | Turns a dry-run log into a plain report of what the agent would have done, what it skipped, and what needs approval. | [GitHub](https://github.com/Aryanch1/Agent-Dry-Run-Report-Writer) |
+| **Agent Human Override Playbook** | Writes the playbook for when a human takes over from an agent mid-task: handover note, context pack, and hand-back rules. | [GitHub](https://github.com/Aryanch1/Agent-Human-Override-Playbook) |
+| **Agent Kill Switch Drill Planner** | Plans a timed drill to stop a runaway agent: who pulls the switch, what stops first, and how work resumes safely. | [GitHub](https://github.com/Aryanch1/Agent-Kill-Switch-Drill-Planner) |
+| **Agent Model Swap Regression Planner** | Plans regression checks when swapping the model under an agent so quality, cost, and refusals are compared fairly. | [GitHub](https://github.com/Aryanch1/Agent-Model-Swap-Regression-Planner) |
+| **Agent Output Provenance Tagger** | Tags each part of an agent's output as sourced, inferred, or invented-risk so readers know what to trust. | [GitHub](https://github.com/Aryanch1/Agent-Output-Provenance-Tagger) |
+| **Agent Permission Budget Planner** | Sets daily caps on what an autonomous agent may spend, send, delete, or change before it must stop and ask. | [GitHub](https://github.com/Aryanch1/Agent-Permission-Budget-Planner) |
+| **Agent Sandbox Test Planner** | Designs sandbox tests that try to make an agent leak data, overspend, or act outside its brief, before it goes live. | [GitHub](https://github.com/Aryanch1/Agent-Sandbox-Test-Planner) |
+| **Agent Side Effect Ledger** | Keeps a ledger of everything an agent changed in the outside world, with undo steps for each entry. | [GitHub](https://github.com/Aryanch1/Agent-Side-Effect-Ledger) |
+| **Agent Tool Scope Minimizer** | Cuts an agent's tool list to the smallest set that still does the job, removing broad tools that invite misuse. | [GitHub](https://github.com/Aryanch1/Agent-Tool-Scope-Minimizer) |
+| **AI Ads Agent Brief Builder** | Briefs an ads agent: goal, budget caps, audiences it may test, claims it may never make, and kill rules. | [GitHub](https://github.com/Aryanch1/AI-Ads-Agent-Brief-Builder) |
+| **AI Avatar Disclosure Writer** | Writes honest AI-avatar disclosures for profiles, video captions, and sponsor posts that satisfy platform rules. | [GitHub](https://github.com/Aryanch1/AI-Avatar-Disclosure-Writer) |
+| **AI Interview Practice Loop Planner** | Builds a 7-day interview practice loop: question sets, timed answers, feedback rubric, and retry of weak spots. | [GitHub](https://github.com/Aryanch1/AI-Interview-Practice-Loop-Planner) |
+| **AI Invoice Followup Agent Planner** | Plans an invoice follow-up agent: reminder ladder, tone per step, dispute pause, and payment confirmation. | [GitHub](https://github.com/Aryanch1/AI-Invoice-Followup-Agent-Planner) |
+| **AI Music Rights Checklist Planner** | Checks AI-generated music plans for platform payout, vocal likeness, and licensing risks before release. | [GitHub](https://github.com/Aryanch1/AI-Music-Rights-Checklist-Planner) |
+| **AI Review Summary Trust Checker** | Checks an AI review summary against the actual reviews so praise and complaints are not distorted. | [GitHub](https://github.com/Aryanch1/AI-Review-Summary-Trust-Checker) |
+| **AI Tool Tier List Builder** | Builds an honest AI tool tier list from your own tested criteria, with who each tier is actually for. | [GitHub](https://github.com/Aryanch1/AI-Tool-Tier-List-Builder) |
+| **AI Video Caption Style Picker** | Picks caption style, size, placement, and word-by-word timing for short video that stays readable on a phone. | [GitHub](https://github.com/Aryanch1/AI-Video-Caption-Style-Picker) |
+| **AI Video Demo Script Writer** | Writes a 45-second product demo script: problem, screen action, result, and one honest limitation. | [GitHub](https://github.com/Aryanch1/AI-Video-Demo-Script-Writer) |
 | **ForgeSkills** | Small composable engineering skills for coding agents with a CLI to list search install validate and scaffold them | [GitHub](https://github.com/Aryanch1/ForgeSkills) |
 | **HeatShield** | Heat safety companion for outdoor workers: feels-like heat risk, hourly heat timeline, shade break and water plan, plain-words AI coach (React Native, Expo, TypeScript, Python, Gemini AI) | [GitHub](https://github.com/Aryanch1/HeatShield) |
 | **LLM Evaluation Harness** | LLM evaluation harness in Java: golden set scoring with exact match, keyword coverage, similarity and latency, pluggable model adapters, CI-ready exit codes | [GitHub](https://github.com/Aryanch1/LLM-Evaluation-Harness) |
