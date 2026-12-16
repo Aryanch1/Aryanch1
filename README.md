@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **ForgeSkills** | Small composable engineering skills for coding agents with a CLI to list search install validate and scaffold them | [GitHub](https://github.com/Aryanch1/ForgeSkills) |
 | **HeatShield** | Heat safety companion for outdoor workers: feels-like heat risk, hourly heat timeline, shade break and water plan, plain-words AI coach (React Native, Expo, TypeScript, Python, Gemini AI) | [GitHub](https://github.com/Aryanch1/HeatShield) |
 | **LLM Evaluation Harness** | LLM evaluation harness in Java: golden set scoring with exact match, keyword coverage, similarity and latency, pluggable model adapters, CI-ready exit codes | [GitHub](https://github.com/Aryanch1/LLM-Evaluation-Harness) |
 | **Daily Skills Pack 2026 12 16** | Fifty new agent, creator, automation, brand and solopreneur skills built and trial tested on 2026-12-16, with a help skill listing every command | [GitHub](https://github.com/Aryanch1/Daily-Skills-Pack-2026-12-16) |
