@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **Verdict (Decision Making AI Agent)** | Complete decision governance agent with weighted criteria, expected value, regret, bias checks, sensitivity, action plan and audit trail. Windows exe, Android APK and web, with a Gemini explain and challenge layer. | [GitHub](https://github.com/Aryanch1/Decision-Making-AI-Agent) | 
 | **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
 | **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub](https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
 | **Agent Daily Briefing Designer** | Designs a 2-minute daily agent briefing: yesterday done, today risks, approvals waiting, one decision needed. | [GitHub](https://github.com/Aryanch1/Agent-Daily-Briefing-Designer) |
