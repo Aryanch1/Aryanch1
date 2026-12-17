@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
 | **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub](https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
 | **Agent Daily Briefing Designer** | Designs a 2-minute daily agent briefing: yesterday done, today risks, approvals waiting, one decision needed. | [GitHub](https://github.com/Aryanch1/Agent-Daily-Briefing-Designer) |
 | **Agent Dry Run Report Writer** | Turns a dry-run log into a plain report of what the agent would have done, what it skipped, and what needs approval. | [GitHub](https://github.com/Aryanch1/Agent-Dry-Run-Report-Writer) |
