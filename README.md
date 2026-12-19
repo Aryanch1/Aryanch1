@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **MindCapsule** | Portable verifiable knowledge capsules for AI agents with pinned roots, cited local search and proof receipts. | [GitHub](https://github.com/Aryanch1/MindCapsule) 
 | **LaunchReel** | Turns a brief into a launch film rendered as editable code, with a timed storyboard, an animated HTML film, captions and a pace check. | [GitHub](https://github.com/Aryanch1/LaunchReel) | |
 | **Agent Memory Retention Policy Writer** | Writes retention rules for what an agent may remember, for how long, and what must auto-expire or need re-consent. | [GitHub](https://github.com/Aryanch1/Agent-Memory-Retention-Policy-Writer) |
 | **Agent Memory Conflict Resolver** | Resolves conflicts when an agent remembers two different facts about the same person, project, or preference. | [GitHub](https://github.com/Aryanch1/Agent-Memory-Conflict-Resolver) |
@@ -637,3 +638,4 @@ te daily agent briefing: yesterday done, today risks, approvals waiting, one dec
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>
+| **MindCapsule** | Portable verifiable knowledge capsules for AI agents with pinned roots, cited local search and proof receipts. 
