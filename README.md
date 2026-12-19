@@ -55,6 +55,9 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **AirAware** | Indoor air and ventilation companion with freshness score and action plan. | [GitHub](https://github.com/Aryanch1/AirAware) |
+| **Document-QA** | Document question answering with page citations, local BM25 index. | [GitHub](https://github.com/Aryanch1/Document-QA) |
+| **Skills Pack 10** | 50 real work skills plus Skills Help 10 extra. | [GitHub](https://github.com/Aryanch1/Skills-Pack-10) |
 | **MindCapsule** | Portable verifiable knowledge capsules for AI agents with pinned roots, cited local search and proof receipts. | [GitHub](https://github.com/Aryanch1/MindCapsule) 
 | **LaunchReel** | Turns a brief into a launch film rendered as editable code, with a timed storyboard, an animated HTML film, captions and a pace check. | [GitHub](https://github.com/Aryanch1/LaunchReel) | |
 | **Agent Memory Retention Policy Writer** | Writes retention rules for what an agent may remember, for how long, and what must auto-expire or need re-consent. | [GitHub](https://github.com/Aryanch1/Agent-Memory-Retention-Policy-Writer) |
