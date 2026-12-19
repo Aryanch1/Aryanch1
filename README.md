@@ -638,4 +638,3 @@ te daily agent briefing: yesterday done, today risks, approvals waiting, one dec
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>
-| **MindCapsule** | Portable verifiable knowledge capsules for AI agents with pinned roots, cited local search and proof receipts. 
