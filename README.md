@@ -119,8 +119,10 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Skills Help 8** | Lists every command in the 2026-12-17 fifty skill pack grouped by theme, with one line per skill. | [GitHub](https://github.com/Aryanch1/Skills-Help-8) |
 | **Verdict (Decision Making AI Agent)** | Complete decision governance agent with weighted criteria, expected value, regret, bias checks, sensitivity, action plan and audit trail. Windows exe, Android APK and web, with a Gemini explain and challenge layer. | [GitHub](https://github.com/Aryanch1/Decision-Making-AI-Agent) | 
 | **AstraDesk Agent** | Jarvis like desktop and mobile personal assistant with memory, approval inbox, reminders, follow ups and daily briefing. | [GitHub](https://github.com/Aryanch1/AstraDesk-Agent) |
- | **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
-| **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub](https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
+ | **CitePilot Agent** | Jarvis like research assistant, cited answers from your sources, exe plus APK. | [GitHub](https://github.com/Aryanch1/CitePilot-Agent) |
+| **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
+| **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub]
+(https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
 | **Agent Daily Briefing Designer** | Designs a 2-minu
 te daily agent briefing: yesterday done, today risks, approvals waiting, one decision needed. | [GitHub](https://github.com/Aryanch1/Agent-Daily-Briefing-Designer) |
 | **Agent Dry Run Report Writer** | Turns a dry-run log into a plain report of what the agent would have done, what it skipped, and what needs approval. | [GitHub](https://github.com/Aryanch1/Agent-Dry-Run-Report-Writer) |
@@ -638,3 +640,5 @@ te daily agent briefing: yesterday done, today risks, approvals waiting, one dec
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>
+
+| **CitePilot Agent** | Jarvis like research assistant, cited answers from your sources, 
