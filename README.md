@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **PipeGuard** | Winter pipe freeze prevention companion. | [GitHub](https://github.com/Aryanch1/PipeGuard) |
 | **[AgentWire](https://github.com/Aryanch1/AgentWire)** | Typed events between any agent and any app, with streamed messages, app tools, shared state and human approvals. | [GitHub](https://github.com/Aryanch1/AgentWire) |
 | **AirAware** | Indoor air and ventilation companion with freshness score and action plan. | [GitHub](https://github.com/Aryanch1/AirAware) |
 | **Document-QA** | Document question answering with page citations, local BM25 index. | [GitHub](https://github.com/Aryanch1/Document-QA) |
