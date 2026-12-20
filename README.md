@@ -55,7 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **PipeGuard** | Winter pipe freeze prevention companion. | [GitHub](https://github.com/Aryanch1/PipeGuard) |
+| **PipeGuard** | Winter pipe freeze prevention companion. | [Live](https://pipeguard-pied.vercel.app) · [GitHub](https://github.com/Aryanch1/PipeGuard) |
 | **GraphQL-API-Server** | Spring Boot GraphQL API for project and task tracking, plus a React client. | [GitHub](https://github.com/Aryanch1/GraphQL-API-Server) |
 | **Skills Pack 11**| 50 real work skills plus Skills Help 11 extra, 51 total, for agentic workflows, MCP, multimodal creators and durable automation. |[GitHub](https://github.com/Aryanch1/Skills-Pack-11) |
 |**[AgentWire](https://github.com/Aryanch1/AgentWire)** | Typed events between any agent and any app, with streamed messages, app tools, shared state and human approvals. | [GitHub](https://github.com/Aryanch1/AgentWire) |
