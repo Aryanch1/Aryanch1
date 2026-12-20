@@ -56,9 +56,11 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | Project | What it is | Links |
 | --- | --- | --- |
 | **PipeGuard** | Winter pipe freeze prevention companion. | [GitHub](https://github.com/Aryanch1/PipeGuard) |
+| **GraphQL-API-Server** | Spring Boot GraphQL API for project and task tracking, plus a React client. | [GitHub](https://github.com/Aryanch1/GraphQL-API-Server) |
 | **[AgentWire](https://github.com/Aryanch1/AgentWire)** | Typed events between any agent and any app, with streamed messages, app tools, shared state and human approvals. | [GitHub](https://github.com/Aryanch1/AgentWire) |
 | **AirAware** | Indoor air and ventilation companion with freshness score and action plan. | [GitHub](https://github.com/Aryanch1/AirAware) |
 | **Document-QA** | Document question answering with page citations, local BM25 index. | [GitHub](https://github.com/Aryanch1/Document-QA) |
+
 | **Skills Pack 10** | 50 real work skills plus Skills Help 10 extra. | [GitHub](https://github.com/Aryanch1/Skills-Pack-10) |
 | **MindCapsule** | Portable verifiable knowledge capsules for AI agents with pinned roots, cited local search and proof receipts. | [GitHub](https://github.com/Aryanch1/MindCapsule) 
 | **LaunchReel** | Turns a brief into a launch film rendered as editable code, with a timed storyboard, an animated HTML film, captions and a pace check. | [GitHub](https://github.com/Aryanch1/LaunchReel) | |
