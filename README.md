@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **ShieldSweep** | Local source security scanner with challenged findings and clear reports. | [GitHub](https://github.com/Aryanch1/ShieldSweep) |
 | **PipeGuard** | Winter pipe freeze prevention companion. | [Live](https://pipeguard-pied.vercel.app) · [GitHub](https://github.com/Aryanch1/PipeGuard) |
 | **GraphQL-API-Server** | Spring Boot GraphQL API for project and task tracking, plus a React client. | [GitHub](https://github.com/Aryanch1/GraphQL-API-Server) |
 | **Skills Pack 11**| 50 real work skills plus Skills Help 11 extra, 51 total, for agentic workflows, MCP, multimodal creators and durable automation. |[GitHub](https://github.com/Aryanch1/Skills-Pack-11) |
