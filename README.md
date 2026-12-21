@@ -130,6 +130,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **AstraDesk Agent** | Jarvis like desktop and mobile personal assistant with memory, approval inbox, reminders, follow ups and daily briefing. | [GitHub](https://github.com/Aryanch1/AstraDesk-Agent) |
  | **CitePilot Agent** | Jarvis like research assistant, cited answers from your sources, exe plus APK. | [GitHub](https://github.com/Aryanch1/CitePilot-Agent) |
 | **TempoPilot Agent** | Jarvis like calendar and reminders assistant with conflict approvals, free slots and daily briefing (Windows exe, Android APK, web). | [GitHub](https://github.com/Aryanch1/TempoPilot-Agent) |
+| **ForgePilot Agent** | Jarvis like coding helper: explain, review, debug, generate, approval gated git. | [GitHub](https://github.com/Aryanch1/ForgePilot-Agent) |
 | **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
 | **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub]
 (https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
