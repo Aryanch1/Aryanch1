@@ -55,7 +55,10 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **WireSmith** | Turns a browser capture into a typed Python and TypeScript API client. | [GitHub](https://github.com/Aryanch1/WireSmith) |
+| **WarmCheck**|Home heating safety planner: heater, room, clearance and alarms in; 0 to 100 risk score, safer setup advice and ordered checklist out.|[GitHub](https://github.com/Aryanch1/WarmCheck)|
+|**Realtime-Chat-Server**|Spring Boot WebSocket chat server with rooms, presence, typing indicators, capped history, REST endpoints, and per-session rate limiting (Java 17).|[GitHub](https://github.com/Aryanch1/Realtime-Chat-Server)|
+|**Skills Pack 13**|50 real work skills plus Skills Help 13 extra, 51 total, for agentic workflows.|[GitHub](https://github.com/Aryanch1/Skills-Pack-13)|
+|**WireSmith** | Turns a browser capture into a typed Python and TypeScript API client. | [GitHub](https://github.com/Aryanch1/WireSmith) |
 | **StepSafe** | Winter walking fall risk planner with risk score, safer window advice and checklists. | [GitHub](https://github.com/Aryanch1/StepSafe) |
 | **AI Code Reviewer** | AI code reviewer for reviewing code changes. | [GitHub](https://github.com/Aryanch1/AI-Code-Reviewer) |
 | **Skills Pack 12** | Skills pack for agentic workflows. | [GitHub](https://github.com/Aryanch1/Skills-Pack-12) |
