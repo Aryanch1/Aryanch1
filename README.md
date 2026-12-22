@@ -55,6 +55,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **WireSmith** | Turns a browser capture into a typed Python and TypeScript API client. | [GitHub](https://github.com/Aryanch1/WireSmith) |
 | **StepSafe** | Winter walking fall risk planner with risk score, safer window advice and checklists. | [GitHub](https://github.com/Aryanch1/StepSafe) |
 | **AI Code Reviewer** | AI code reviewer for reviewing code changes. | [GitHub](https://github.com/Aryanch1/AI-Code-Reviewer) |
 | **Skills Pack 12** | Skills pack for agentic workflows. | [GitHub](https://github.com/Aryanch1/Skills-Pack-12) |
