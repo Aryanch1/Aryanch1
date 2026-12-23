@@ -140,9 +140,10 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **TempoPilot Agent** | Jarvis like calendar and reminders assistant with conflict approvals, free slots and daily briefing (Windows exe, Android APK, web). | [GitHub](https://github.com/Aryanch1/TempoPilot-Agent) |
 | **ForgePilot Agent** | Jarvis like coding helper: explain, review, debug, generate, approval gated git. | [GitHub](https://github.com/Aryanch1/ForgePilot-Agent) |
 | **StudyPilot Agent** | Jarvis like study assistant: flashcards, spaced repetition reviews, quizzes and a day by day study plan, exe plus APK. | [GitHub](https://github.com/Aryanch1/StudyPilot-Agent) |
+| **HirePilot Agent** | Jarvis like job hunt assistant: pipeline tracking, honest JD match scores, tailoring checklists, interview prep and follow up flags, with Windows exe and Android APK. | [GitHub](https://github.com/Aryanch1/HirePilot-Agent) |
 | **PlugBench** | A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them. | [GitHub](https://github.com/Aryanch1/PlugBench) |
 | **Agent Approval Fatigue Auditor** | Finds approval prompts users rubber-stamp and redesigns them so only real decisions interrupt a human. | [GitHub]
-(https://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
+(htp://github.com/Aryanch1/Agent-Approval-Fatigue-Auditor) |
 | **Agent Daily Briefing Designer** | Designs a 2-minu
 te daily agent briefing: yesterday done, today risks, approvals waiting, one decision needed. | [GitHub](https://github.com/Aryanch1/Agent-Daily-Briefing-Designer) |
 | **Agent Dry Run Report Writer** | Turns a dry-run log into a plain report of what the agent would have done, what it skipped, and what needs approval. | [GitHub](https://github.com/Aryanch1/Agent-Dry-Run-Report-Writer) |
