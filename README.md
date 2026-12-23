@@ -55,6 +55,9 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 | Project | What it is | Links |
 | --- | --- | --- |
+|**RentReady**|Apartment tour red flag checker with true monthly cost, tour score and landlord questions.|[GitHub](https://github.com/Aryanch1/RentReady)|
+|**Booking System API**|Transactional Spring Boot reservation API with pessimistic locking, availability search, pricing quotes, cancel and reschedule.|[GitHub](https://github.com/Aryanch1/Booking-System-API)|
+|**Skills Pack 14**|50 real work skills plus Skills Help 14 extra, 51 total, for agentic workflows.|[GitHub](https://github.com/Aryanch1/Skills-Pack-14)|
 |**PaperPilot**|Paper only trading research agent with backtests, a transparent scorecard, and risk guards.|[GitHub](https://github.com/Aryanch1/PaperPilot)|
 | **WarmCheck**|Home heating safety planner: heater, room, clearance and alarms in; 0 to 100 risk score, safer setup advice and ordered checklist out.|[GitHub](https://github.com/Aryanch1/WarmCheck)|
 |**Realtime-Chat-Server**|Spring Boot WebSocket chat server with rooms, presence, typing indicators, capped history, REST endpoints, and per-session rate limiting (Java 17).|[GitHub](https://github.com/Aryanch1/Realtime-Chat-Server)|
