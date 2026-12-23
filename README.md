@@ -75,6 +75,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 | **Document-QA** | Document question answering with page citations, local BM25 index. | [GitHub](https://github.com/Aryanch1/Document-QA) |
 
 <img src="assets/head-tech.svg" alt="Tech Stack" width="880" />
+
 **Languages**
 
 ![Languages](https://skillicons.dev/icons?i=java,python,ts,js,dart,kotlin,cpp,cs)
