@@ -22,7 +22,7 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
 
 - 🔭 &nbsp;Currently building **MindMate AI** — an open-source AI assistant app, live on web, Android & iOS
 - 🧠 &nbsp;Specialised in **Java · Spring Boot · React · TypeScript · Python · AWS · GenAI/RAG**
-- 🏆 &nbsp;**1,000+ DSA problems solved** across LeetCode (611) and GeeksforGeeks (920) — Institute Rank 1 on GFG
+- 🏆 &nbsp;**1,000+ DSA problems solved** across LeetCode (612) and GeeksforGeeks (930) — Institute Rank 1 on GFG
 - ☁️ &nbsp;**AWS Certified** ×3 — AI Practitioner · Developer Associate · Cloud Practitioner
 - 🎓 &nbsp;Master's in Information Systems Technologies — Wilmington University
 - 🤝 &nbsp;Open to collaborating on full-stack and AI-powered products
@@ -147,8 +147,8 @@ I'm a **Full-Stack Developer & AI Engineer** with 3+ years of experience buildin
   <a href="https://www.geeksforgeeks.org/profile/aryanmov1z0"><img src="assets/gfg-card.svg" alt="GeeksforGeeks stats card — updated daily" width="660" /></a>
 </p>
 
-- **LeetCode:** 611 solved (179 Easy · 303 Medium · 129 Hard) · 365-day badge
-- **GeeksforGeeks:** 920 solved · Coding Score 2779 · Institute Rank 1 · 485 POTDs
+- **LeetCode:** 612 solved (180 Easy · 303 Medium · 129 Hard) · 365-day badge
+- **GeeksforGeeks:** 930 solved · Coding Score 2792 · Institute Rank 1 · 485 POTDs
 
 ---
 
